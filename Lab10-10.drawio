@@ -1,0 +1,73 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0" version="29.5.3">
+  <diagram name="หน้า-1" id="A7PymDEUD_eYS2fseHDo">
+    <mxGraphModel dx="1031" dy="561" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="k5A5gT0kCtWESVeDp1UO-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="280" width="360" x="120" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="k5A5gT0kCtWESVeDp1UO-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="130" width="840" x="120" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="k5A5gT0kCtWESVeDp1UO-4" edge="1" parent="1" source="k5A5gT0kCtWESVeDp1UO-3" style="endArrow=none;html=1;rounded=0;exitX=-0.002;exitY=0.436;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.005;entryY=0.407;entryDx=0;entryDy=0;entryPerimeter=0;" target="k5A5gT0kCtWESVeDp1UO-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="460" y="370" as="sourcePoint" />
+            <mxPoint x="510" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0B0ZNAru8m9rnMeu10C--1" edge="1" parent="1" source="k5A5gT0kCtWESVeDp1UO-1" style="endArrow=none;html=1;rounded=0;exitX=-0.004;exitY=0.196;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.198;entryDx=0;entryDy=0;entryPerimeter=0;" target="k5A5gT0kCtWESVeDp1UO-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="520" y="310" as="sourcePoint" />
+            <mxPoint x="570" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0B0ZNAru8m9rnMeu10C--2" edge="1" parent="1" source="k5A5gT0kCtWESVeDp1UO-1" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="k5A5gT0kCtWESVeDp1UO-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="520" y="310" as="sourcePoint" />
+            <mxPoint x="570" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0B0ZNAru8m9rnMeu10C--4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="280" width="360" x="600" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="0B0ZNAru8m9rnMeu10C--5" edge="1" parent="1" source="0B0ZNAru8m9rnMeu10C--4" style="endArrow=none;html=1;rounded=0;exitX=-0.004;exitY=0.196;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.198;entryDx=0;entryDy=0;entryPerimeter=0;" target="0B0ZNAru8m9rnMeu10C--4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1000" y="310" as="sourcePoint" />
+            <mxPoint x="1050" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0B0ZNAru8m9rnMeu10C--6" edge="1" parent="1" source="0B0ZNAru8m9rnMeu10C--4" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="0B0ZNAru8m9rnMeu10C--4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1000" y="310" as="sourcePoint" />
+            <mxPoint x="1050" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BiSf2vGe84OBQdd0D8rH-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontStyle=1" value="Rectangle" vertex="1">
+          <mxGeometry height="30" width="60" x="270" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="BiSf2vGe84OBQdd0D8rH-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontStyle=1" value="Triangle" vertex="1">
+          <mxGeometry height="30" width="60" x="760" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="BiSf2vGe84OBQdd0D8rH-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontStyle=1" value="Test" vertex="1">
+          <mxGeometry height="30" width="60" x="510" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="BiSf2vGe84OBQdd0D8rH-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=14;" value="&lt;div&gt;length : int&lt;/div&gt;&lt;div&gt;width : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="70" x="130" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="BiSf2vGe84OBQdd0D8rH-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=14;" value="&lt;div&gt;Rectangle()&lt;/div&gt;&lt;div&gt;Rectangle( : int,w : int)&lt;/div&gt;&lt;div&gt;area() : int&lt;/div&gt;&lt;div&gt;display() : void&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="180" x="130" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="BiSf2vGe84OBQdd0D8rH-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=14;" value="&lt;div&gt;base : int&lt;/div&gt;&lt;div&gt;height : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="70" x="620" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="BiSf2vGe84OBQdd0D8rH-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=14;" value="&lt;div&gt;Triangle()&lt;/div&gt;&lt;div&gt;Triangle(b : int,h : int)&lt;/div&gt;&lt;div&gt;area() : double&lt;/div&gt;&lt;div&gt;display() : void&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="620" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="BiSf2vGe84OBQdd0D8rH-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=14;" value="main(args : String[] ) : void)" vertex="1">
+          <mxGeometry height="30" width="180" x="460" y="470" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
